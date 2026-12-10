@@ -1,6 +1,8 @@
 ---
 name: zxc-find-skills
 description: Using when you need to add 'zxc-xxx' skills.
+metadata:
+  internal: true
 ---
 
 ## Install

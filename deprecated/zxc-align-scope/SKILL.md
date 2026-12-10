@@ -1,6 +1,8 @@
 ---
 name: zxc-align-scope
 description: Aligns the scope of code modifications for the current task using the `zxc-human-readable-code-plan` skill.
+metadata:
+  internal: true
 ---
 
 ## Responsibility

@@ -1,6 +1,8 @@
 ---
 name: zxc-align-need
 description: Identify the user's needs, provide alignment with goals and available solutions and provide actionable recommendations.
+metadata:
+  internal: true
 ---
 
 ## Input

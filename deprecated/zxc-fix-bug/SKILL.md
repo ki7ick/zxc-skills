@@ -1,6 +1,8 @@
 ---
 name: zxc-fix-bug
 description: Use this workflow when fixing bugs.
+metadata:
+  internal: true
 ---
 
 Fix bugs should follow the steps below, and show current and next step number title in progressing.

@@ -2,6 +2,8 @@
 name: zxc-agent
 description: An agent for handling tasks and interactions within the zxc ecosystem.
 disable-model-invocation: true
+metadata:
+  internal: true
 ---
 
 

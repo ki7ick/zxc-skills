@@ -1,6 +1,8 @@
 ---
 name: zxc-coding-style
 description: TS/TSX coding style rules - avoid complex ternaries, assign return expressions to named variables, extract multi-statement JSX event handlers into named functions. Use when writing or modifying TypeScript/React code.
+metadata:
+  internal: true
 ---
 
 ## Guidelines
