@@ -19,5 +19,8 @@ npx skills add ki7ick/zxc-skills
 更新：
 
 ```bash
+# 更新已安装的
 npx skills update --source ki7ick/zxc-skills
+# 更新全部 zxc skills
+npx skills update --source ki7ick/zxc-skills --discover
 ```

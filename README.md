@@ -19,5 +19,8 @@ npx skills add ki7ick/zxc-skills
 Update:
 
 ```bash
+# update existing
 npx skills update --source ki7ick/zxc-skills
+# update all zxc skills
+npx skills update --source ki7ick/zxc-skills --discover
 ```
