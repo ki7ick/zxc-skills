@@ -15,3 +15,9 @@ Install:
 ```bash
 npx skills add ki7ick/zxc-skills
 ```
+
+Update:
+
+```bash
+npx skills update --source ki7ick/zxc-skills
+```
