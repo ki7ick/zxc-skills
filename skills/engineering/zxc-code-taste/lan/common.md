@@ -13,6 +13,8 @@ handleClick
 spec
 name
 data
+isLoading
+error
 
 // good
 open => categoryFormOpen
@@ -20,6 +22,8 @@ handleClick => handleSubmit
 spec => jobSpec
 name => projectName
 data => projects
+isLoading => snapshotLoading
+error => snapshotError
 ...
 
 ```
