@@ -21,11 +21,10 @@ A document of a shared understanding.
 > 
 > 1. **Goal & Background**
 > 2. **Scope & Non-Goals**
-> 3. **Codebase Context**
-> 4. **Expected Behavior & Constraints**
-> 5. **Edge Cases & Error Handling**
-> 6. **Acceptance Criteria**
-> 7. **Assumptions & Open Decisions**
+> 3. **Expected Behavior & Constraints**
+> 4. **Edge Cases & Error Handling**: not code, should be business.
+> 5. **Acceptance Criteria**
+> 6. **Assumptions & Open Decisions**
 
 - name: `spec-xxx.md`(like: `spec-lessons-share.md`, `xxx` is a short description of the requirements.)
 - location: `.zxc/in-progress/spec-xxx.md` in project root directory.
