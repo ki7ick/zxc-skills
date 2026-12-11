@@ -23,7 +23,7 @@ Read the changes of this PR firstly.
 > - Clear execution relation.
 > - Contain all main changes.
 
-2. Give a PR title.
+2. Give a PR title (use english only)
 > A few words to summary the feature or this PR.
 
 3. Give a PR description.
