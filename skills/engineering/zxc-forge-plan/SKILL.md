@@ -1,32 +1,30 @@
 ---
 name: zxc-forge-plan
-description: Generate an implementation plan from a spec or requirement. Use when creating a plan, design, or refactoring proposal.
+description: Explore design options and generate an implementation plan from a spec or requirement. Use when creating a plan, design, or refactoring proposal.
 ---
 
 ## Goal
 
-Turn a requirement (`.zxc/in-progress/spec-xxx.md` or user text) into a clear, actionable implementation plan.
+Propose viable approaches for a requirement, and generate the plan document once confirmed.
 
 ## Process
 
-1. Explore the codebase.
-2. Write the plan document.
-3. Review with the user and refine based on feedback or questions.
+1. Propose approaches (pros/cons + recommendation) and wait until agreed.
+2. Write the plan.
+3. Refine based on user feedback.
 
 ## Rules
 
-1. Never edit source code; only write or update the plan file.
-2. Focus on structure and key flow, not full implementation.
-3. Keep it concise; cut irrelevant details.
-4. Avoid excessive defensive design — keep logic simple and solid.
+1. Show structure and key flow, not full implementation — keep it concise.
+2. Avoid excessive defensive design; keep logic simple and solid.
 
 ## Output
 
-- Path: `.zxc/in-progress/plan-xxx.md` (reuse `xxx` from `spec-xxx.md` if applicable; e.g. `plan-lessons-share.md`)
-- Must include:
-  - **Scope** (affected code & domain)
-  - **Architecture chain** (key call relationships)
-  - **Core changes & function skeletons** (purpose and key flow)
+- Path: `.zxc/in-progress/plan-xxx.md` (match `spec-xxx.md` slug if present)
+- Include:
+  - Scope (affected code & domain)
+  - Architecture chain (key call relationships)
+  - Core changes & function skeletons
 
 ### Snippet Style
 
