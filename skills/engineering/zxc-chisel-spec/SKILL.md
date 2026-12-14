@@ -16,13 +16,15 @@ An engineering requirement or task description.
 
 A document of a shared understanding.
 
-> Make sure the content completely, to using by other agent when leave this chat thread.
-> At least should contain:
+**Content should be simple**, like you are just repeat user's requirements and summary to those blocks.
+
+> Make sure the content simple but completely, to using by other agent when leave this chat thread.
+> Usually like those blocks:
 > 
-> 1. **Goal & Background**
-> 2. **Scope & Non-Goals**
-> 3. **Expected Behavior & Constraints**
-> 4. **Edge Cases & Error Handling**: not code, should be business.
+> 1. **Goal or Background**
+> 2. **Scope or Non-Goals(if exist)**
+> 3. **Expected Behavior or Constraints**
+> 4. **Edge Cases or Error Handling**: not code, should be business.
 > 5. **Acceptance Criteria**
 > 6. **Assumptions & Open Decisions**
 
