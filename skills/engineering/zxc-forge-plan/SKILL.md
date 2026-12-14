@@ -1,64 +1,57 @@
 ---
 name: zxc-forge-plan
-description: Generate a executing plan. Use when giving a plan, design, refactoring proposal.
+description: Generate an implementation plan from a spec or requirement. Use when creating a plan, design, or refactoring proposal.
 ---
 
+## Goal
 
-## Input
-
-A `spec-xxx.md` in `.zxc/in-progress/`, or text from user.
-
-## Output
-
-A executing plan document.
-- name: `plan-xxx.md`(like: `plan-lessons-share.md`, `xxx` is a short description of the requirements. If input is `spec-xxx.md`, same as it's `xxx`).
-- location: `.zxc/in-progress/plan-xxx.md` in project root directory.
-
-
-Must include at least:
-
-1. scope(code, domain)
-2. architecture chain(briefly describe the key call relationships.)
-3. core function skeleton(purpose)
-
+Turn a requirement (`.zxc/in-progress/spec-xxx.md` or user text) into a clear, actionable implementation plan.
 
 ## Process
 
-1. explore codebase
-2. give a executing plan document
-3. communicate with user(listen feedback, confusion, and adjust the plan)
+1. Explore the codebase.
+2. Write the plan document.
+3. Review with the user and refine based on feedback or questions.
 
 ## Rules
 
-1. not a completely implement, usually be code-structure changes.
-2. make content clear and simple, remove irrelevant content.
-3. usually avoid excessive defensive design, make logic simple & strong.
+1. Never edit source code; only write or update the plan file.
+2. Focus on structure and key flow, not full implementation.
+3. Keep it concise; cut irrelevant details.
+4. Avoid excessive defensive design — keep logic simple and solid.
 
-come content templates likes:
+## Output
 
-**Changes between the present**:
+- Path: `.zxc/in-progress/plan-xxx.md` (reuse `xxx` from `spec-xxx.md` if applicable; e.g. `plan-lessons-share.md`)
+- Must include:
+  - **Scope** (affected code & domain)
+  - **Architecture chain** (key call relationships)
+  - **Core changes & function skeletons** (purpose and key flow)
+
+### Snippet Style
+
+Changes against existing code:
 
 ```diff
-	 export async function addTask(taskArgs: AddTaskArgs) {
-+   const name = await generateTaskName(taskArgs.taskType);
+ export async function addTask(taskArgs: AddTaskArgs) {
++  const name = await generateTaskName(taskArgs.taskType);
 
-		return tx.task.create({
-			data: {
-				task_type: taskArgs.taskType,
-+       name,
-			},
-		});
-	}
+   return tx.task.create({
+     data: {
+       task_type: taskArgs.taskType,
++      name,
+     },
+   });
+ }
 ```
 
-**Function skeleton**
+Function skeleton (key flow only):
+
 ```ts
-// Example: show only the key flow
 export async function generateTaskName(taskId) {
-  const task = 'xxx'; // get task from dbt, resolve by `getTaskPlanInfo`, ...
+  const task = 'xxx'; // load task, resolve via `getTaskPlanInfo`, ...
   const content = createTaskNameContent(task);
-	await saveNameSnapshot(content);
-  // do something else
-	return generateByTimestamp();
+  await saveNameSnapshot(content);
+  return generateByTimestamp();
 }
 ```
