@@ -32,6 +32,7 @@ Must include at least:
 
 1. not a completely implement, usually be code-structure changes.
 2. make content clear and simple, remove irrelevant content.
+3. usually avoid excessive defensive design, make logic simple & strong.
 
 come content templates likes:
 
