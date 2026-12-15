@@ -41,3 +41,17 @@ function getTaskType(task: Task) {
   return taskType;
 }
 ```
+
+## Case 3: Arrow Function Braces
+
+Always add braces to arrow function.
+
+```ts
+// bad 
+const openFilePicker = () => inputRef.current?.click();
+
+// good
+const openFilePicker = () => {
+  inputRef.current?.click();
+}
+```
