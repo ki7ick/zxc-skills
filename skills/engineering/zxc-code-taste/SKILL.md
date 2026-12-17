@@ -12,7 +12,7 @@ To get completely code style tastes by language:
 2. `react` language: `./lan/react.md`
 3. common language: `./lan/common.md`
 
-## Design Philosophy
+## Code Design Philosophy
 
 ### **Always avoid** over-abstraction and premature extraction of utility functions.
 
@@ -28,3 +28,7 @@ For those cases, you should be **carefully**:
 1. code and logic simple enough, extraction actually increases the cognitive load. Usually happens in business logic.
 2. Terrible linear readability.
 3. Logic can be cohesive.
+
+## Code Rules
+
+1. use latest code syntax.
