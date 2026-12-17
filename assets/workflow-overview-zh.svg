@@ -1,0 +1,243 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="zxc-skills 瑞士工业海报风工作流图">
+  <defs>
+    <!-- Fine architectural Swiss grid -->
+    <pattern id="swiss-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#E2DACB" stroke-width="0.9"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .title { font-family: "PingFang SC", "Helvetica Neue", "Noto Sans SC", sans-serif; font-weight: 900; fill: #111111; }
+    .meta { font-family: "SF Mono", "JetBrains Mono", ui-monospace, monospace; font-weight: 700; font-size: 11px; letter-spacing: 1px; }
+    .step-num { font-family: "SF Mono", "Helvetica Neue", monospace; font-weight: 900; font-size: 15px; fill: #FFFFFF; }
+    .step-label { font-family: "PingFang SC", "Noto Sans SC", sans-serif; font-weight: 800; font-size: 14px; fill: #FFFFFF; }
+    .skill { font-family: "SF Mono", "JetBrains Mono", ui-monospace, monospace; font-weight: 800; font-size: 15px; fill: #111111; }
+    .desc { font-family: "PingFang SC", "Noto Sans SC", sans-serif; font-weight: 600; font-size: 13px; fill: #333333; }
+    .pill-mono { font-family: "SF Mono", "JetBrains Mono", ui-monospace, monospace; font-weight: 700; font-size: 10.5px; fill: #111111; }
+    .pill-cn { font-family: "PingFang SC", "Noto Sans SC", sans-serif; font-weight: 700; font-size: 11px; fill: #111111; }
+  </style>
+
+  <!-- Warm Archival Paper Background -->
+  <rect width="1280" height="720" fill="#F4EFE6"/>
+  <rect width="1280" height="720" fill="url(#swiss-grid)"/>
+
+  <!-- Bold Industrial Top & Bottom Frame Rules -->
+  <rect x="24" y="24" width="1232" height="672" fill="none" stroke="#111111" stroke-width="2.5"/>
+
+  <!-- ==================== SWISS HEADER BAND ==================== -->
+  <line x1="24" y1="126" x2="1256" y2="126" stroke="#111111" stroke-width="2.5"/>
+
+  <!-- Left Title Block -->
+  <rect x="48" y="46" width="12" height="58" fill="#E84A27"/>
+  <text x="76" y="76" class="title" font-size="30" letter-spacing="-0.3">zxc-skills — AI 编程 Agent 工程工作流</text>
+  <text x="76" y="102" class="meta" fill="#555555">SPEC-DRIVEN ENGINEERING PIPELINE // 5 STAGES + 2 GUARDRAILS</text>
+
+  <!-- Right Signal Tag (Neo-Brutalist offset shadow) -->
+  <rect x="974" y="56" width="258" height="42" fill="#111111"/>
+  <rect x="970" y="52" width="258" height="42" fill="#E84A27" stroke="#111111" stroke-width="2"/>
+  <text x="1099" y="79" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-weight="800" font-size="14.5" fill="#FFFFFF">工程化协作，拒绝 Vibe Coding</text>
+
+  <!-- ==================== 5 MODULAR PIPELINE CARDS ==================== -->
+
+  <!-- CARD 1: 01 · 需求澄清 (Cobalt Blue) -->
+  <g transform="translate(48, 162)">
+    <rect x="4" y="4" width="212" height="292" fill="#111111"/>
+    <rect x="0" y="0" width="212" height="292" fill="#FFFDF9" stroke="#111111" stroke-width="2.2"/>
+    <!-- Solid color header band -->
+    <rect x="0" y="0" width="212" height="46" fill="#1D4ED8" stroke="#111111" stroke-width="2.2"/>
+    <rect x="0" y="0" width="48" height="46" fill="#111111"/>
+    <text x="24" y="29" text-anchor="middle" class="step-num">01</text>
+    <text x="64" y="29" class="step-label">需求澄清</text>
+
+    <!-- Geometric icon -->
+    <g transform="translate(88, 66)" stroke="#111111" stroke-width="2.2" fill="none">
+      <circle cx="15" cy="15" r="11" fill="#DBEAFE"/>
+      <line x1="23" y1="23" x2="32" y2="32" stroke-width="3"/>
+    </g>
+
+    <text x="106" y="136" text-anchor="middle" class="skill">zxc-chisel-spec</text>
+    <line x1="24" y1="150" x2="188" y2="150" stroke="#111111" stroke-width="1.2"/>
+    <text x="106" y="178" text-anchor="middle" class="desc">先读代码，逐个追问</text>
+    <text x="106" y="200" text-anchor="middle" class="desc">暴露盲点、对齐需求</text>
+
+    <!-- Bottom artifact block -->
+    <rect x="14" y="236" width="184" height="36" fill="#DBEAFE" stroke="#111111" stroke-width="1.6"/>
+    <text x="106" y="258" text-anchor="middle" class="pill-mono">.zxc/in-progress/spec.md</text>
+  </g>
+
+  <!-- Sharp Arrow 1 -> 2 -->
+  <g stroke="#111111" stroke-width="2.4" fill="#111111">
+    <line x1="264" y1="308" x2="283" y2="308"/>
+    <polygon points="281,302 290,308 281,314"/>
+  </g>
+
+  <!-- CARD 2: 02 · 方案设计 (Deep Indigo) -->
+  <g transform="translate(291, 162)">
+    <rect x="4" y="4" width="212" height="292" fill="#111111"/>
+    <rect x="0" y="0" width="212" height="292" fill="#FFFDF9" stroke="#111111" stroke-width="2.2"/>
+    <rect x="0" y="0" width="212" height="46" fill="#4338CA" stroke="#111111" stroke-width="2.2"/>
+    <rect x="0" y="0" width="48" height="46" fill="#111111"/>
+    <text x="24" y="29" text-anchor="middle" class="step-num">02</text>
+    <text x="64" y="29" class="step-label">方案设计</text>
+
+    <!-- Geometric blueprint icon -->
+    <g transform="translate(88, 66)" stroke="#111111" stroke-width="2.2" fill="none">
+      <rect x="3" y="4" width="30" height="26" fill="#E0E7FF"/>
+      <line x1="13" y1="4" x2="13" y2="30"/>
+      <line x1="13" y1="16" x2="33" y2="16"/>
+    </g>
+
+    <text x="106" y="136" text-anchor="middle" class="skill">zxc-forge-plan</text>
+    <line x1="24" y1="150" x2="188" y2="150" stroke="#111111" stroke-width="1.2"/>
+    <text x="106" y="178" text-anchor="middle" class="desc">比选方案优缺点</text>
+    <text x="106" y="200" text-anchor="middle" class="desc">输出精简实施计划</text>
+
+    <rect x="14" y="236" width="184" height="36" fill="#E0E7FF" stroke="#111111" stroke-width="1.6"/>
+    <text x="106" y="258" text-anchor="middle" class="pill-mono">.zxc/in-progress/plan.md</text>
+  </g>
+
+  <!-- Sharp Arrow 2 -> 3 -->
+  <g stroke="#111111" stroke-width="2.4" fill="#111111">
+    <line x1="507" y1="308" x2="526" y2="308"/>
+    <polygon points="524,302 533,308 524,314"/>
+  </g>
+
+  <!-- CARD 3: 03 · 计划执行 (Forest Teal) -->
+  <g transform="translate(534, 162)">
+    <rect x="4" y="4" width="212" height="292" fill="#111111"/>
+    <rect x="0" y="0" width="212" height="292" fill="#FFFDF9" stroke="#111111" stroke-width="2.2"/>
+    <rect x="0" y="0" width="212" height="46" fill="#0F766E" stroke="#111111" stroke-width="2.2"/>
+    <rect x="0" y="0" width="48" height="46" fill="#111111"/>
+    <text x="24" y="29" text-anchor="middle" class="step-num">03</text>
+    <text x="64" y="29" class="step-label">计划执行</text>
+
+    <!-- Geometric terminal icon -->
+    <g transform="translate(88, 66)" stroke="#111111" stroke-width="2.2" fill="none">
+      <rect x="2" y="4" width="32" height="26" fill="#CCFBF1"/>
+      <polyline points="9,12 15,17 9,22"/>
+      <line x1="18" y1="22" x2="27" y2="22"/>
+    </g>
+
+    <text x="106" y="136" text-anchor="middle" class="skill">zxc-exec-plan</text>
+    <line x1="24" y1="150" x2="188" y2="150" stroke="#111111" stroke-width="1.2"/>
+    <text x="106" y="178" text-anchor="middle" class="desc">手动触发执行计划</text>
+    <text x="106" y="200" text-anchor="middle" class="desc">严格遵循代码品味</text>
+
+    <rect x="14" y="236" width="184" height="36" fill="#CCFBF1" stroke="#111111" stroke-width="1.6"/>
+    <text x="106" y="258" text-anchor="middle" class="pill-cn">代码实现 + 测试</text>
+  </g>
+
+  <!-- Sharp Arrow 3 -> 4 -->
+  <g stroke="#111111" stroke-width="2.4" fill="#111111">
+    <line x1="750" y1="308" x2="769" y2="308"/>
+    <polygon points="767,302 776,308 767,314"/>
+  </g>
+
+  <!-- CARD 4: 04 · 多维审查 (Ochre Yellow) -->
+  <g transform="translate(777, 162)">
+    <rect x="4" y="4" width="212" height="292" fill="#111111"/>
+    <rect x="0" y="0" width="212" height="292" fill="#FFFDF9" stroke="#111111" stroke-width="2.2"/>
+    <rect x="0" y="0" width="212" height="46" fill="#D97706" stroke="#111111" stroke-width="2.2"/>
+    <rect x="0" y="0" width="48" height="46" fill="#111111"/>
+    <text x="24" y="29" text-anchor="middle" class="step-num">04</text>
+    <text x="64" y="29" class="step-label">多维审查</text>
+
+    <!-- Geometric 3-node parallel review icon -->
+    <g transform="translate(88, 66)" stroke="#111111" stroke-width="2.2" fill="none">
+      <circle cx="18" cy="7" r="4.5" fill="#FEF3C7"/>
+      <circle cx="6" cy="26" r="4.5" fill="#FEF3C7"/>
+      <circle cx="30" cy="26" r="4.5" fill="#FEF3C7"/>
+      <line x1="15" y1="11" x2="9" y2="22"/>
+      <line x1="21" y1="11" x2="27" y2="22"/>
+      <line x1="11" y1="26" x2="25" y2="26"/>
+    </g>
+
+    <text x="106" y="136" text-anchor="middle" class="skill">zxc-code-review</text>
+    <line x1="24" y1="150" x2="188" y2="150" stroke="#111111" stroke-width="1.2"/>
+    <text x="106" y="178" text-anchor="middle" class="desc">锚定基准点</text>
+    <text x="106" y="200" text-anchor="middle" class="desc">3 个并行子 Agent 审查</text>
+
+    <rect x="14" y="236" width="184" height="36" fill="#FEF3C7" stroke="#111111" stroke-width="1.6"/>
+    <text x="106" y="258" text-anchor="middle" class="pill-cn">业务逻辑 · 测试验证 · 代码规范</text>
+  </g>
+
+  <!-- Sharp Arrow 4 -> 5 -->
+  <g stroke="#111111" stroke-width="2.4" fill="#111111">
+    <line x1="993" y1="308" x2="1012" y2="308"/>
+    <polygon points="1010,302 1019,308 1010,314"/>
+  </g>
+
+  <!-- CARD 5: 05 · 归档交付 (Signal Vermilion) -->
+  <g transform="translate(1020, 162)">
+    <rect x="4" y="4" width="212" height="292" fill="#111111"/>
+    <rect x="0" y="0" width="212" height="292" fill="#FFFDF9" stroke="#111111" stroke-width="2.2"/>
+    <rect x="0" y="0" width="212" height="46" fill="#E84A27" stroke="#111111" stroke-width="2.2"/>
+    <rect x="0" y="0" width="48" height="46" fill="#111111"/>
+    <text x="24" y="29" text-anchor="middle" class="step-num">05</text>
+    <text x="64" y="29" class="step-label">归档交付</text>
+
+    <!-- Geometric archive / ship box icon -->
+    <g transform="translate(88, 66)" stroke="#111111" stroke-width="2.2" fill="none">
+      <rect x="3" y="4" width="30" height="8" fill="#FFEDD5"/>
+      <rect x="6" y="12" width="24" height="19" fill="#FFFFFF"/>
+      <line x1="13" y1="20" x2="23" y2="20"/>
+    </g>
+
+    <text x="106" y="128" text-anchor="middle" class="skill" font-size="14">zxc-archive-task</text>
+    <text x="106" y="147" text-anchor="middle" class="skill" font-size="14">&amp; zxc-pr</text>
+    <line x1="24" y1="158" x2="188" y2="158" stroke="#111111" stroke-width="1.2"/>
+    <text x="106" y="184" text-anchor="middle" class="desc">归档 Spec &amp; Plan</text>
+    <text x="106" y="206" text-anchor="middle" class="desc">生成 PR 架构图与说明</text>
+
+    <rect x="14" y="236" width="184" height="36" fill="#FFEDD5" stroke="#111111" stroke-width="1.6"/>
+    <text x="106" y="258" text-anchor="middle" class="pill-mono">.zxc/completed/ + PR</text>
+  </g>
+
+  <!-- ==================== TECHNICAL BUS CONNECTORS ==================== -->
+  <g stroke="#111111" stroke-width="1.8" stroke-dasharray="4 4" fill="none">
+    <line x1="154" y1="534" x2="154" y2="462"/>
+    <line x1="397" y1="534" x2="397" y2="462"/>
+    <line x1="640" y1="534" x2="640" y2="462"/>
+    <line x1="883" y1="534" x2="883" y2="462"/>
+    <line x1="1126" y1="534" x2="1126" y2="462"/>
+  </g>
+  <g fill="#111111">
+    <polygon points="154,458 149,466 159,466"/>
+    <polygon points="397,458 392,466 402,466"/>
+    <polygon points="640,458 635,466 645,466"/>
+    <polygon points="883,458 878,466 888,466"/>
+    <polygon points="1126,458 1121,466 1131,466"/>
+  </g>
+
+  <!-- ==================== BOTTOM GUARDRAILS BAR ==================== -->
+  <g transform="translate(48, 534)">
+    <!-- Solid offset shadow -->
+    <rect x="4" y="4" width="1184" height="136" fill="#111111"/>
+    <rect x="0" y="0" width="1184" height="136" fill="#FFFDF9" stroke="#111111" stroke-width="2.2"/>
+
+    <!-- Top industrial black title bar -->
+    <rect x="0" y="0" width="1184" height="34" fill="#111111"/>
+    <rect x="14" y="11" width="12" height="12" fill="#E84A27"/>
+    <text x="36" y="22" font-family="PingFang SC, Noto Sans SC, sans-serif" font-weight="800" font-size="13" fill="#FFFFFF">全程生效的工程规范</text>
+    <text x="1168" y="21" text-anchor="end" class="meta" fill="#A3A3A3">ALWAYS-ON GUARDRAILS // BASE LAYER</text>
+
+    <!-- Vertical center divider -->
+    <line x1="592" y1="34" x2="592" y2="136" stroke="#111111" stroke-width="2.2"/>
+
+    <!-- Left Guardrail: zxc-code-taste -->
+    <g transform="translate(24, 52)">
+      <rect x="0" y="4" width="44" height="44" fill="#111111"/>
+      <text x="22" y="32" text-anchor="middle" font-family="SF Mono, monospace" font-weight="800" font-size="16" fill="#FFFFFF">&lt;/&gt;</text>
+      <text x="62" y="23" class="skill" font-size="17">zxc-code-taste</text>
+      <text x="62" y="47" class="desc" font-size="13">避免过度抽象 · 保持线性可读 · TS / React / 通用规范</text>
+    </g>
+
+    <!-- Right Guardrail: zxc-git-taste -->
+    <g transform="translate(616, 52)">
+      <rect x="0" y="4" width="44" height="44" fill="#E84A27" stroke="#111111" stroke-width="1.8"/>
+      <text x="22" y="32" text-anchor="middle" font-family="SF Mono, monospace" font-weight="800" font-size="15" fill="#FFFFFF">GIT</text>
+      <text x="62" y="23" class="skill" font-size="17">zxc-git-taste</text>
+      <text x="62" y="47" class="desc" font-size="13">统一英文 Commit · 分支名 · PR 标题规范</text>
+    </g>
+  </g>
+</svg>
