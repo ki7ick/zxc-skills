@@ -55,3 +55,25 @@ const openFilePicker = () => {
   inputRef.current?.click();
 }
 ```
+
+## Case 4: Early Return
+
+Always use multi-line braces for early-return `if` statements.
+
+```ts
+// bad
+function sampleWindow() {
+  if (spanX === 0) return;
+
+  matchedLayers += 1;
+}
+
+// good
+function sampleWindow() {
+  if (spanX === 0) {
+    return;
+  }
+
+  matchedLayers += 1;
+}
+```
