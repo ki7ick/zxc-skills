@@ -1,6 +1,7 @@
 ---
 name: zxc-code-review
 description: Review the changes since a fixed point((commit, branch, tag, or merge-base). Use when the user wants to review a branch, a PR, work-in-progress changes, or asks to "review since X".
+disable-model-invocation: true
 ---
 
 ## Process

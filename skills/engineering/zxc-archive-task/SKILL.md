@@ -1,6 +1,7 @@
 ---
 name: zxc-archive-task
 description: Archive spec & plans. Using when executed a plan.
+disable-model-invocation: true
 ---
 
 ## Goal

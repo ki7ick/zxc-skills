@@ -1,6 +1,7 @@
 ---
 name: zxc-forge-plan
 description: Explore design options and generate an implementation plan from a spec or requirement. Use when creating a plan, design, or refactoring proposal.
+disable-model-invocation: true
 ---
 
 ## Goal
