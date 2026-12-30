@@ -4,15 +4,38 @@ description: Generate info for pr.
 disable-model-invocation: true
 ---
 
-## Prepare
+### Output
 
-Check the `excalidraw-diagram` skill exist.
+1. PR title.
+2. PR description.
+3. Functional changes diagram.
+4. Code changes diagram.
 
-> If not exist, give those commands to user, ask for choose: 
-> 1. `npx skills add https://github.com/coleam00/excalidraw-diagram-skill --skill excalidraw-diagram` for project.
-> 2. `npx skills add https://github.com/coleam00/excalidraw-diagram-skill --skill excalidraw-diagram -g` for global.
-> Notice, don't run those commands by yourself.
+### Rules
 
+1. PR title: should use english.
+
+2. PR description: should use chinese and make it simple, like:
+
+  ```
+  ## 功能改动
+
+  - **工具栏**
+    - 增加分割线
+    - 增加单选区背景
+  - **选区列表**
+    - 分组功能，支持`新建`、`重命名` xxxx
+    - xxx
+
+  ![Feature changes](./feature-changes.png)
+
+  ## 代码改动
+  ![Main changes](./main-changes.png)
+  ```
+
+3. Functional changes diagram: run in the browser, capture them, assembled into a single image(or more images if content too many) finally.
+
+4. Code changes diagram: main change of the code, group by functional or code architecture(depends on whether the architectural changes or the feature implementation are more substantial)
 
 ### Process
 
