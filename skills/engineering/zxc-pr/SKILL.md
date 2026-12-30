@@ -39,16 +39,11 @@ disable-model-invocation: true
 
 ### Process
 
-Read the changes of this PR firstly.
+1. Read the changes of this PR firstly.
 
-1. use `excalidraw-diagram` skill to generate a architecture image about this PR for the reviewer.
-> - use chinese in diagram.
-> - Clear execution relation.
-> - Contain all main changes.
+2. Spawn two sub-agents in parallel.
 
-2. Give a PR title (use english only)
-> A few words to summary the feature or this PR.
+Sub-agent responsibilities:
 
-3. Give a PR description.
-> Make content simple and completely. The language should match the current language of user. The Content must include at least:
-> 1. main change
+> 1. Generate functional changes diagram.
+> 2. Generate code changes diagram
