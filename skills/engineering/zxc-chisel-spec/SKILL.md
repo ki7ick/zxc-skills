@@ -1,6 +1,7 @@
 ---
 name: zxc-chisel-spec
 description: Clarify requirements by uncovering gaps, contradictions, and ambiguities, then optionally produce a spec for downstream handoff. Use when receiving a new, ambiguous, or non-trivial requirement.
+disable-model-invocation: true
 ---
 
 ## Goal
